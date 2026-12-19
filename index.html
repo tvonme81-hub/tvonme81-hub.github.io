@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TvOnME</title>
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#080808">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; media-src 'self' https: blob:; connect-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+
+<script defer src="activation.js"></script>
+</head>
+<body class="activation-locked"><section id="activationGate" aria-label="TvOnME activation"><div class="activation-panel"><div class="activation-brand">TvOnME</div><h1>Activate TvOnME</h1><p>Enter your four-digit activation PIN.</p><div id="activationDots" aria-label="PIN entry" aria-live="polite"></div><div id="activationKeypad"></div><p id="activationStatus" role="status" aria-live="polite"></p></div></section>
+<header><strong><span>▶</span> TvOnME</strong><nav id="nav"></nav><button id="settingsShortcut" type="button">Settings</button></header>
+<main id="screen" aria-label="Current screen"></main>
+<footer id="status" role="status"></footer>
+<div id="fireVersion">TvOnME · Smart TV Web · v1.0 test</div>
+<section id="playback" hidden><video id="video" playsinline></video><div id="playHint"></div>
+  <div id="caption" aria-live="off" hidden></div>
+  <div id="playControls" hidden>
+    <div id="trackPanel" role="dialog" aria-labelledby="trackTitle" hidden></div>
+    <div class="timeline"><span id="playTime">0:00</span>
+      <input id="seek" type="range" min="0" max="0" step="1" value="0" aria-label="Playback position">
+      <span id="playDuration">0:00</span>
+    </div>
+    <div id="playActions"></div>
+  </div></section>
+</body>
+</html>
